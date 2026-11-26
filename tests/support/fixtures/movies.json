@@ -1,0 +1,98 @@
+{
+  "create": {
+    "title": "World War Z",
+    "overview": "Gerry Lane precisa encontrar a origem de uma pandemia zumbi que ameaça destruir a humanidade.",
+    "company": "Paramount Pictures",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "covers/world-war-z.png"
+  },
+  "zombieland": {
+    "title": "Zombieland",
+    "overview": "Um grupo de sobreviventes atravessa os Estados Unidos em um mundo dominado por zumbis.",
+    "company": "Columbia Pictures",
+    "release_year": 2009,
+    "featured": false,
+    "cover": "covers/zombieland.png"
+  },
+  "zombieland_double_tap": {
+    "title": "Zombieland Double Tap",
+    "overview": "Os sobreviventes enfrentam novos tipos de zumbis e desafios enquanto procuram um lugar seguro.",
+    "company": "Columbia Pictures",
+    "release_year": 2019,
+    "featured": false,
+    "cover": "covers/zombieland-double-tap.png"
+  },
+  "dawn_of_the_dead": {
+    "title": "Dawn of the Dead",
+    "overview": "Um grupo de sobreviventes se refugia em um shopping enquanto uma epidemia transforma pessoas em zumbis.",
+    "company": "Universal Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "covers/dawn-of-the-dead.png"
+  },
+  "land_of_the_dead": {
+    "title": "Land of the Dead",
+    "overview": "Em um mundo dominado por zumbis, os humanos vivem protegidos em uma cidade fortificada.",
+    "company": "Universal Pictures",
+    "release_year": 2005,
+    "featured": false,
+    "cover": "covers/land-of-the-dead.png"
+  },
+  "warm_bodies": {
+    "title": "Warm Bodies",
+    "overview": "Um zumbi chamado R começa a recuperar sua humanidade após conhecer uma jovem sobrevivente.",
+    "company": "Lionsgate Films",
+    "release_year": 2013,
+    "featured": false,
+    "cover": "covers/warm-bodies.png"
+  },
+  "army_of_the_dead": {
+    "title": "Army of the Dead",
+    "overview": "Um grupo de mercenários invade uma cidade infestada de zumbis para realizar um assalto.",
+    "company": "Netflix",
+    "release_year": 2021,
+    "featured": false,
+    "cover": "covers/army-of-the-dead.png"
+  },
+  "i_am_legend": {
+    "title": "I Am Legend",
+    "overview": "Robert Neville é um dos últimos sobreviventes de uma pandemia que transformou a humanidade em criaturas perigosas.",
+    "company": "Warner Bros. Pictures",
+    "release_year": 2007,
+    "featured": false,
+    "cover": "covers/i-am-legend.png"
+  },
+  "resident_evil": {
+    "title": "Resident Evil",
+    "overview": "Uma equipe entra em uma instalação subterrânea após um vírus transformar funcionários em criaturas mortais.",
+    "company": "Sony Pictures",
+    "release_year": 2002,
+    "featured": false,
+    "cover": "covers/resident-evil.png"
+  },
+  "resident_evil_apocalypse": {
+    "title": "Resident Evil Apocalypse",
+    "overview": "Alice tenta escapar de Raccoon City enquanto a cidade é tomada por zumbis e criaturas mutantes.",
+    "company": "Sony Pictures",
+    "release_year": 2004,
+    "featured": false,
+    "cover": "covers/resident-evil-apocalypse.png"
+  },
+  "pride_and_prejudice_and_zombies": {
+    "title": "Pride and Prejudice and Zombies",
+    "overview": "Elizabeth Bennet e suas irmãs enfrentam uma epidemia de zumbis enquanto lidam com conflitos sociais.",
+    "company": "Sony Pictures",
+    "release_year": 2016,
+    "featured": false,
+    "cover": "covers/pride-and-prejudice-and-zombies.png"
+  },
+  "the_dead_dont_die": {
+    "title": "The Dead Don't Die",
+    "overview": "Uma pequena cidade é surpreendida por uma invasão de zumbis após os mortos começarem a voltar à vida.",
+    "company": "Universal Pictures",
+    "release_year": 2019,
+    "featured": false,
+    "cover": "covers/the-dead-dont-die.png"
+  }
+}
